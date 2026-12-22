@@ -95,7 +95,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "c0fb9212333c9c20",
@@ -198,7 +199,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41b0c55b994c3e4e",
+  "active": "38b344dc6960a111",
   "lastOpenFiles": [
     "2026년 메모/2026년 12월 4주.md",
     "2026년 메모/README.md",
